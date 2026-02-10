@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgba(175, 161, 161, 0.959);
+    color: black;
+    line-height: 1.6;
+
+}
+
+#form-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: auto;
+}
+
+#login {
+    display: flex;
+    padding: 10px;
+    border-radius: 5px;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    width: 320px;
+
+
+}
+
+fieldset {
+    border: 1px solid rgb(255, 251, 251);
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+fieldset:hover {
+    border-color: rgb(209, 209, 238);
+}
+
+.usuario-1,
+.senha-1 {
+    border-radius: 4px;
+    border-color: rgb(114, 170, 192);
+    height: 1.75rem;
+    font-size: .90rem;
+    margin: auto;
+    padding: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+    padding-inline: 20px;
+
+}
+
+.usuario-1::placeholder,
+.senha-1::placeholder {
+    color: rgb(163, 166, 167);
+
+}
+
+.usuario-1:focus,
+.senha-1:focus {
+    outline: none;
+    border-color: rgb(81, 121, 140);
+    box-shadow: 0 0 8px rgba(81, 121, 140, 0.7);
+    background-color: rgb(235, 245, 250);
+}
+
+
+
+.usuario,
+.senha {
+    color: rgb(78, 193, 247);
+    font-size: 16px;
+    margin-bottom: 3px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+button {
+    background-color: rgb(114, 170, 192);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 7px;
+}
+
+button:hover {
+    background-color: rgb(81, 121, 140);
+}
